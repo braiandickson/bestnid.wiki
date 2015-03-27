@@ -1,7 +1,8 @@
-Bienvenido a la Wiki del proyecto Bestnid!
+#Bienvenido a la Wiki del proyecto Bestnid!  
 
-Wombat Software Solutions
+##Wombat Software Solutions  
 
-Braian Dickson - braiandickson@gmail.com
-Hugo Tonelli - hugotonelli@gmail.com
-Mariano Giagante - mariano.giagante@gmail.com
+Braian Dickson - braiandickson@gmail.com  
+Hugo Tonelli - hugotonelli@gmail.com  
+Mariano Giagante - mariano.giagante@gmail.com  
+
