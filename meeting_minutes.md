@@ -1,7 +1,4 @@
 ## Minutas de reunión
-
-***
-
 [Volver](https://github.com/braiandickson/bestnid/wiki)
 
 ***
