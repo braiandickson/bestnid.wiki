@@ -1,5 +1,7 @@
 ## Minutas de reunión
 
+***
+
 ### 05/03/2015 (Jueves) - 19:00 ~ 19:30
 ### Temas principales: Armado de grupo, interpretación inicial del proyecto, herramientas a usar, tareas.
 
@@ -11,8 +13,12 @@ Armado de grupo, inscripción en la página,, fecha primera reunión de grupo.
 Tarea próxima reunión: Preparar mínimo 10 preguntas cada uno, investigar herramientas de mockup, repaso de Ruby on Rails.
 Consigna siguiente reunión: Intercambiar opiniones de preguntas formuladas para ordenar la entrevista. Revisión de mockup inicial.
 
+***
+
 ### 10/03/2015 (Martes) - 17:00 ~ 17:20
-### PREGUNTAS AJENAS AL CUESTIONARIO
+### Discusión grupal de preguntas ajenas al cuestionario.
+
+***
 
 ### 16/03/2015 (Lunes) - 13:00 ~ 15:00
 ### Revisión, discusión y catalogamiento de preguntas en abierta/cerrada. 
@@ -20,8 +26,12 @@ Selección de preguntas para la entrevista: 22 preguntas (9 Abiertas, 13 cerrada
 Tarea próxima reunión: Hacer mockups basados en sitios conocidos de subastas.
 Próxima reunión del grupo: Martes 17 de Marzo, después de la teoría.
 
+***
+
 ### 17/03/2015 (Martes) - 17:00 ~ 18:00
 ### Pulir detalles antes de la entrevista
+
+***
 
 ### 26/03/2015 (Jueves) - 10:00 ~ 
 ### Puesta en común del resultado de la entrevista realizada el 17/03 con el cliente.
