@@ -3,7 +3,7 @@
 ## 05/03/2015 (Jueves) - 19:00 ~ 19:30
 ## Temas principales: Armado de grupo, interpretación inicial del proyecto, herramientas a usar, tareas.
 
-	Nos reunimos luego de la charla de presentación de la materia para inscribir el grupo a través del blog de la Cátedra y definir los primeros pasos para el proyecto.
+Nos reunimos luego de la charla de presentación de la materia para inscribir el grupo a través del blog de la Cátedra y definir los primeros pasos para el proyecto.
 Como grupo, queríamos experimentar con herramientas simples, modernas y vigentes en el ámbito laboral. Por decisión unánime se eligió Ruby on rails como framework para el proyecto dada su facilidad de aprendizaje, legibilidad, por ser de código abierto y de uso profesional en la actualidad. También se decidió considerar el uso de alguna de las herramientas de wireframing y maquetado más usadas, entre las cuales se destacan Axure RP y Balsamiq Mockups. Por experiencias anteriores y su diversidad de herramientas, fue elegido finalmente Axure RP.
 	Se discutieron posibles días y horarios para la primera reunión formal del grupo, además de dejar como tarea para cada integrante el armar una lista de aproximadamente 10 preguntas posibles para la entrevista, para debatir una a una en el próximo encuentro y elegir las que se usarán en la entrevista.
 
