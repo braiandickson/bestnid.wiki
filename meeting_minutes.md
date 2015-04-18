@@ -30,12 +30,46 @@ Próxima reunión del grupo: Martes 17 de Marzo, después de la teoría.
 ***
 
 ### 17/03/2015 (Martes) - 17:00 ~ 18:00
-### Pulir detalles antes de la entrevista
+### Pulir detalles antes de la entrevista. Definir quién mantendría el hilo principal de la entrevista y quién debería enfocarse en tomar la mayor cantidad de notas posibles.
 
 ***
 
-### 26/03/2015 (Jueves) - 10:00 ~ 
+### 26/03/2015 (Jueves) - 10:00 ~ 15:00
 ### Puesta en común del resultado de la entrevista realizada el 17/03 con el cliente.
 Redacción del documento Entrevista, que será uno de los próximos entregables a presentar a la cátedra. Creación del repositorio para versionado del código en desarrollo e instalación de git. Se recibió noticia de que no deberá entregarse el documento Cuestionario.
 Tarea a la brevedad: Enviar url del repositorio incluyendo el nombre del grupo a los ayudantes, para que ellos puedan habilitar nuestras cuentas de Pivotal Tracker.
-Próxima reunión del grupo: Domingo 29 de Marzo, via Google Hangouts.
+Próxima reunión del grupo: Domingo 29 de Marzo.
+
+***
+
+### 29/03/2015 (Domingo) - 16:00 ~ 19:00
+### Primer encuentro de redacción del SRS.
+A partir de la plantilla provista por la Cátedra, siguiendo las aclaraciones en texto azul y usando como referencia algunos documentos SRS liberados en internet, se comenzó a confeccionar el SRS del proyecto. El enfoque tomado para su redacción fue el de esbozar ideas en el primer encuentro, con la finalidad de contar con una base para en un posterior encuentro aportar comentarios individuales, debatirlos e incorporarlos.
+
+***
+
+### 05/04/2015 (Domingo) - 15:00 ~ 18:00 (Shared screen call - Google Hangouts)
+### Segundo encuentro de redacción del SRS.
+Se continuó con la confección del SRS. En esta ocación se tomó el texto redactado el encuentro anterior y, punto por punto, se propusieron e hicieron las modificaciones de estilo, uniformidad y contenido necesarias. Se optó por una conferencia con pantalla compartida a través de Google Hangouts para poder ver en tiempo real las modificaciones hechas y a su vez poder consultar la versión previa y notas de la plantilla otorgada por la Cátedra.
+
+***
+
+### 07/04/2015 (Martes) - 16:30 ~ 18:00
+### Redacción de Historias de Usuario y boceto de Diagrama de Entidad-Relación para consulta.
+Luego de la Teoría, se utilizó una planilla de Microsoft Excel para redactar una versión preliminar de las historias de usuario. Además, se buscaron alternativas gratis online para creación de Diagramas de Entidad Relación, eligiéndose Gliffy para confeccionar un boceto de dicho diagrama para consulta en el horario de práctica.
+
+***
+
+### 14/04/2015 (Martes) - 15:00 ~ 18:00
+### Corrección de Historias de Usuario y Diagrama de Entidad-Relación.
+Concluida la clase teórica, se revisaron las modificaciones propuestas por los ayudantes a las Historias de Usuario y al Diagrama de Entidad-Relación. Se agregaron las Historias de Usuario faltantes, se separaron las más complejas y se realizó, esta vez en lápiz y papel, un Diagrama de Entidad-Relación siguiendo las convenciones de la bibliografía de la Cátedra de Introducción a las Bases de Datos de la UNLP. Se agregaron las entidades faltantes y se enumeraron las consultas de cardinalidad y relaciones para su consulta.
+
+***
+
+### 18/04/2015 (Sábado) - 15:00 ~ 19:00 (Call - Google Hangouts)
+### Volcado de historias de usuario a Pivotal Tracker, catalogación y ordenamiento. Corrección del SRS.
+Se cargaron en Pivotal Tracker las Historias de Usuario, agregándoseles etiquetas bajo dos criterios:
+1. Roles: Usuarios administrador, registrado e invitado.
+2. Funcionalidad: subastas, reportes, categorías y administración de cuentas.
+Se ordenaron las Historias de Usuario en la ventana de Icebox siguiendo el criterio de dependencia entre las mismas.
+Además, se corrigieron los puntos mencionados por los ayudantes en la devolución de la versión 1.00 del SRS.
