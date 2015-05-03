@@ -73,3 +73,7 @@ Se cargaron en Pivotal Tracker las Historias de Usuario, agregándoseles etiquet
 2. Funcionalidad: subastas, reportes, categorías y administración de cuentas.
 Se ordenaron las Historias de Usuario en la ventana de Icebox siguiendo el criterio de dependencia entre las mismas.
 Además, se corrigieron los puntos mencionados por los ayudantes en la devolución de la versión 1.00 del SRS.
+
+### 25/04/2015 (Sábado) - 15:00 ~ 19:00 (Call - Google Hangouts)
+### Confección inicial del Plan de Gestión de Proyecto.
+Se utilizó la información suministrada por los ayudantes para redactar una versión inicial del PGP, que será entregada y corregida a base del feedback de la cátedra. Se resumió un conjunto de dudas a preguntar al respecto en la próxima entrega.
