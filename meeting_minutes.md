@@ -77,3 +77,39 @@ Además, se corrigieron los puntos mencionados por los ayudantes en la devoluci�
 ### 25/04/2015 (Sábado) - 15:00 ~ 19:00 (Call - Google Hangouts)
 ### Confección inicial del Plan de Gestión de Proyecto.
 Se utilizó la información suministrada por los ayudantes para redactar una versión inicial del PGP, que será entregada y corregida a base del feedback de la cátedra. Se resumió un conjunto de dudas a preguntar al respecto en la próxima entrega.
+
+### 28/04/2015 (Martes) - 16:30 ~ 18:00
+### Edición del Plan de Gestión de Proyecto.
+Se continuó con la edición del PGP, agregando definiciones y acrónimos, completando la tabla de asignación de esfuerzo y los planes de procesos técnicos. Se debatieron nuevas dudas para la clase de consulta.
+
+### 03/05/2015 (Domingo) - 15:00 ~ 19:30
+### Finalización del Plan de Gestión del Proyecto.
+Basados en lo consultado durante el horario de la Práctica, se hicieron las correcciones necesarias a la tabla de asignación de esfuerzo, y se agregó un diagrama con la estructura interna. Además, se corrigieron las tablas de plan de personal, plan de adquisición de recursos y se recalcularon los valores presupuestados. También se cargaron a Pivotal Tracker las historias de usuario discutidas con los ayudantes. Por último, se comenzó con la instalación y configuración de Ruby y Rails en las estaciones de trabajo.
+
+### 05/05/2015 (Martes) - 16:00 ~ 18:00
+### Análisis inicial de los documentos de Riesgos e Interfaz.
+Se analizaron las plantillas de los documentos de riesgos e interfaz, generando una lista preliminar de posibles riesgos del proyecto, y se debatieron los interrogantes a consultar con los ayudantes.
+
+### 11/05/2015 (Lunes) - 17:30 ~ 20:00
+### Listado tentativo de los riesgos del proyecto.
+A partir de lo discutido en la reunión anterior se continuó con el listado inicial de posibles riesgos del proyecto, agregando breves aclaraciones de su descripción, posible prevención, mitigación y contingencia. También se comenzó con la redacción del documento de interfaz siguiendo las indicaciones de los ayudantes y agregando capturas provenientes del mockup.
+
+### 16/05/2015 (Sábado) - 16:00 ~ 21:00
+### Redacción final de los documentos de riesgos e interfaz.
+Se ordenaron los riesgos, se agregó la línea de corte y se completaron todos los campos en las tablas de cada uno de los riesgos a partir de las anotaciones anteriores. Además, se agregaron las salidas y atajos al documento de interfaz. 
+
+### 19/05/2015 (Martes) - 16:30 ~ 18:00
+### Preparación de planning poker
+Se discutió la manera de hacer estimaciones, las cuales posteriormente se realizaron, permitiendo priorizar las historias en el Icebox de Pivotal Tracker. Luego se hizo la división tentativa de las tareas por sprint. Se decidió que la historia de usuario que sería usada como referencia de mayor esfuerzo (8 puntos en planning poker) sería la de seleccionar el ganador de la subasta.
+
+### 23/05/2015 (Domingo) - 15:00 ~ 16:00 (Call - Google Hangouts)
+### Planning poker
+Se llevó a cabo la sesión de planning poker online conversando a través de Google Hangouts y realizando la votación utilizando el sitio web Pointing Poker ( https://www.pointingpoker.com/ ). Se cargaron dichas estimaciones a las historias de usuario de Pivotal Tracker.
+
+### 30/05/2015 (Sábado) - 18:00 ~ 04:00
+### Comienzo de la implementación en Ruby on Rails
+Se comenzó agregando las gemas necesarias al Gemfile y la hoja de estilos en scss, para luego continuar con la creación del modelo de productos con su controlador y vista, los formularios de carga y edición, y el modelo de usuario de devise. Luego se incorporaron PaperClip, helpers, etc, llegando así a una funcionalidad básica.
+
+### 31/05/2015 (Domingo) - 15:00 ~ 01:30
+### Segundo encuentro de desarrollo
+Se trabajó en la corrección de errores y conflictos de merges, toma de decisiones en equipo sobre la implementación de la barra de búsqueda y tooltips. Además, se implementó y agregó la barra de búsqueda en el panel de navegación superior.
